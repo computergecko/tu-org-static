@@ -2,7 +2,6 @@ What is in the Zip file
 
 Folders:
  - js
- - lang
 
  Files:
   - index.html          (home)
@@ -12,6 +11,8 @@ Folders:
   - 4.html              (Statement of Faith)
   - commands.html       (The General Commands of Jesus)
   - wisdom.html         (Wisdom, Safety & Privacy)
+  - teach.html          (What we teach)
+  - help.html           (How to help)
   - about.html          (About us)
   - contact.html        (Secure contact)
   - mirrors.html        (Mirrors and offline)
@@ -25,4 +26,6 @@ To use: extract the folder and open index.html in any browser.
 Everything works offline. Copy the whole folder to a USB drive, SD card,
 or phone to pass it on. All of it is CC0 - free to copy, translate, and share.
 
-Scripture quotations are from the World English Bible (WEB), public domain.
+Scripture quotations are from the Berean Standard Bible (BSB), public domain,
+except Acts 13:2 on 1.html and 2.html, which is the NASB 1995 and is not CC0:
+Scripture quotations taken from the (NASB®) New American Standard Bible®, Copyright © 1960, 1971, 1977, 1995 by The Lockman Foundation. Used by permission. All rights reserved. www.Lockman.org

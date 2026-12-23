@@ -7,6 +7,10 @@
 }
 .pray-form { display: grid; gap: 22px; }
 .pray-options { border: 0; margin: 0; padding: 0; display: grid; gap: 14px; }
+/* /pray itself is a little tighter, so the email box and the button reach a phone's first
+   screen. Padma Pulse's form keeps the spacing above. */
+.section-block.first > .pray-form { gap: 14px; }
+.section-block.first > .pray-form .pray-option { padding: 14px 16px; gap: 12px; }
 .pray-option {
   display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: start;
   background: var(--deep-2); border: 2px solid var(--rule, var(--tide)); border-radius: 18px;
@@ -19,7 +23,6 @@
 .pray-option .card-title { margin: 0 8px 2px 0; display: inline-block; }
 .pray-option .card-label { display: block; margin: 0 0 4px; }
 .pray-option-text { display: block; font-size: 17px; line-height: 1.5; color: var(--text); }
-.pray-soon { display: block; margin-top: 8px; font-size: 16px; color: var(--haze); }
 .pray-form input[type="checkbox"] {
   width: 24px; height: 24px; margin: 2px 0 0; accent-color: var(--current);
 }
