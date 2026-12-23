@@ -2,7 +2,6 @@ What is in the Zip file
 
 Folders:
  - js
- - lang
 
  Files:
   - index.html          (home)
@@ -12,6 +11,8 @@ Folders:
   - 4.html              (Statement of Faith)
   - commands.html       (The General Commands of Jesus)
   - wisdom.html         (Wisdom, Safety & Privacy)
+  - teach.html          (What we teach)
+  - help.html           (How to help)
   - about.html          (About us)
   - contact.html        (Secure contact)
   - mirrors.html        (Mirrors and offline)

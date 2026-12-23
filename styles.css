@@ -373,11 +373,40 @@ html:not(.js) .lang-wrap { display: none; } /* choosing a language needs scripts
 .icon-chip.gold { background: var(--gold); color: var(--on-gold); }
 .icon-chip .draw { width: 40px; height: 40px; stroke-width: 6; }
 .framework-title, .pathway-title { font-size: 22px; color: var(--ink); }
+/* What we teach: the plain name leads, the older name sits under it */
+.framework-title .aka {
+  display: block; margin-top: 2px;
+  font-family: var(--f-body); font-size: 16px; font-weight: 600; color: var(--ink);
+}
 
 .pathways { display: flex; flex-direction: column; gap: 30px; margin-top: 8px; }
 .pathway::before { content: ""; width: 48px; height: 6px; border-radius: 3px; background: var(--tile-teal); }
 .pathway.navy::before { background: var(--bar-navy); }
 .pathway.gold::before { background: var(--gold); }
+
+/* ---------------- How to help: one row for each role ---------------- */
+/* The time a role takes is in view and the rest is a tap away. Works with scripts off. */
+.roles { display: flex; flex-direction: column; }
+.role { border-top: 2px solid var(--rule); }
+.role:last-child { border-bottom: 2px solid var(--rule); }
+.role summary {
+  position: relative; display: flex; flex-direction: column; gap: 4px; justify-content: center;
+  min-height: 60px; padding: 14px 44px 14px 0; cursor: pointer; list-style: none;
+}
+.role summary::-webkit-details-marker { display: none; }
+.role summary::after {
+  content: ""; position: absolute; right: 8px; top: 24px; width: 11px; height: 11px;
+  border-right: 3px solid var(--heading); border-bottom: 3px solid var(--heading);
+  transform: rotate(45deg);
+}
+.role[open] summary::after { top: 30px; transform: rotate(-135deg); }
+.role summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.role-name { font-family: var(--f-head); font-size: 22px; font-weight: 700; line-height: 1.2; color: var(--heading); }
+.role-time { font-size: 17px; line-height: 1.45; }
+.role dl { display: flex; flex-direction: column; gap: 4px; margin: 4px 0 18px; }
+.role dt { margin-top: 10px; font-weight: 700; color: var(--heading); }
+.role dd { margin: 0; font-size: 18px; line-height: 1.55; max-width: 31em; }
+.role .cta-buttons { margin-bottom: 24px; }
 
 /* A big tile: The General Commands of Jesus */
 .tile-big {

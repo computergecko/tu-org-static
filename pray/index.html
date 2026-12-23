@@ -14,16 +14,16 @@
   <meta property="og:title" content="Pray with us" />
   <meta property="og:description" content="Prayer emails from Tsunami Unleashed: general prayer updates, the Ganges Pulse daily or weekly, and news of each new prayer guide. Worship first, then pray with understanding." />
   <meta property="og:url" content="https://tsunamiunleashed.org/pray/" />
-  <meta property="og:image" content="https://tsunamiunleashed.org/share.png?v=2026-11-27.1" />
+  <meta property="og:image" content="https://tsunamiunleashed.org/share.png?v=2026-12-23.1" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Three waves above the words A Tsunami of Disciples" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" href="../favicon.ico?v=2026-11-27.1" sizes="16x16 32x32 48x48" />
-  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2026-11-27.1" />
-  <link rel="stylesheet" href="../styles.css?v=2026-11-27.1" />
-  <link rel="stylesheet" href="pray.css?v=2026-11-27.1" />
-  <script src="../js/nav.js?v=2026-11-27.1"></script>
+  <link rel="icon" href="../favicon.ico?v=2026-12-23.1" sizes="16x16 32x32 48x48" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2026-12-23.1" />
+  <link rel="stylesheet" href="../styles.css?v=2026-12-23.1" />
+  <link rel="stylesheet" href="pray.css?v=2026-12-23.1" />
+  <script src="../js/nav.js?v=2026-12-23.1"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -37,15 +37,10 @@
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
       <div class="nav-links" id="site-menu">
-        <a href="../1.html">Love Jesus first</a>
-        <a href="../2.html">Obey Him</a>
-        <a href="../3.html">Pass it on</a>
-        <a href="../index.html#eternal-life">Eternal life</a>
         <a href="index.html" aria-current="page">Pray with us</a>
+        <a href="../help.html">How to help</a>
+        <a href="../teach.html">What we teach</a>
         <a href="../about.html">About us</a>
-        <span class="nav-extra">
-          <a href="../contact.html">Secure contact</a>
-        </span>
         <span class="nav-family" role="group" aria-labelledby="family-menu-label">
           <span class="nav-family-label" id="family-menu-label">Family of sites</span>
           <a href="https://tothelord.com/">Be with God</a>
@@ -59,7 +54,6 @@
 
   <div class="page-shell">
     <main class="inner" id="main">
-
       <div class="opening">
         <div class="opening-inner">
           <h1 class="page-heading">Pray with us</h1>
@@ -67,34 +61,11 @@
       </div>
 
       <section class="section-block first">
-        <p class="section-intro">
-          Prayer starts with worship. Before we ask God for anything, we come to know Him and love Him.
-          Then we carry the people He loves to Him.
-        </p>
-        <p class="section-intro">
-          That is what these emails are for. Choose what you would like to receive, and we will send it to
-          your inbox. Each one is a short guide to help you worship first, then pray with understanding.
-        </p>
-      </section>
-
-      <section class="section-block">
         <!-- Posts to the main domain by full URL, so the form also works from the mirrors. -->
         <form class="pray-form" method="post" action="https://tsunamiunleashed.org/pray/subscribe" accept-charset="utf-8">
           <!--fill:error--><!--/fill-->
-
           <fieldset class="pray-options">
-            <legend class="visually-hidden">Choose what you would like to receive</legend>
-
-            <label class="pray-option" id="prayer-updates">
-              <input type="checkbox" name="audience" value="prayer-updates" />
-              <span>
-                <span class="card-title">General prayer updates</span>
-                <span class="card-label">Occasional</span>
-                <span class="pray-option-text">News and prayer needs from across the movement, sent only when
-                  there is something worth praying about. A few times a year.</span>
-              </span>
-            </label>
-
+            <legend class="visually-hidden">The daily guide</legend>
             <label class="pray-option" id="ganges-pulse">
               <input type="checkbox" name="audience" value="ganges-pulse-daily" />
               <span>
@@ -105,7 +76,36 @@
                   live there. A link in every email lets you change the hour.</span>
               </span>
             </label>
+          </fieldset>
+          <div class="pray-field">
+            <label for="email">Email address</label>
+            <input id="email" type="email" name="email" value="" autocomplete="email" maxlength="254" required />
+          </div>
+          <!-- Spam trap: people never see or fill this field. -->
+          <div class="pray-hp" aria-hidden="true">
+            <label for="website">Leave this empty</label>
+            <input id="website" type="text" name="website" value="" tabindex="-1" autocomplete="off" />
+          </div>
+          <label class="pray-check">
+              <input type="checkbox" name="privacy" value="yes" required aria-describedby="privacy-help" />
+              <span>I'll keep these guides private, as their conditions ask.</span>
+            </label>
+          <div class="pray-actions">
+            <button class="btn btn-primary" type="submit">Sign up</button>
+          </div>
+          <!-- The notice comes from tu-distro's assets/prayer.json (npm run pray:sync-page); edit it there. -->
+          <p class="pray-help" id="privacy-help"><!--prayer:privacy-->The guides name believers only as they wished to be named, and some of the data in them may not be republished. Please share them by email or on paper, never on a website or social media.<!--/prayer--></p>
 
+          <p class="section-intro">
+          Prayer starts with worship. Before we ask God for anything, we come to know Him and love Him.
+          Then we carry the people He loves to Him.
+        </p>
+          <p class="section-intro">
+          That is what these emails are for. Choose what you would like to receive, and we will send it to
+          your inbox. Each one is a short guide to help you worship first, then pray with understanding.
+        </p>
+          <fieldset class="pray-options">
+            <legend class="visually-hidden">Other guides</legend>
             <label class="pray-option" id="ganges-pulse-weekly">
               <input type="checkbox" name="audience" value="ganges-pulse" />
               <span>
@@ -116,7 +116,15 @@
                   arrives early Monday morning, ready for the week ahead.</span>
               </span>
             </label>
-
+            <label class="pray-option" id="prayer-updates">
+              <input type="checkbox" name="audience" value="prayer-updates" />
+              <span>
+                <span class="card-title">General prayer updates</span>
+                <span class="card-label">Occasional</span>
+                <span class="pray-option-text">News and prayer needs from across the movement, sent only when
+                  there is something worth praying about. A few times a year.</span>
+              </span>
+            </label>
             <label class="pray-option" id="guide-announcements">
               <input type="checkbox" name="audience" value="guide-announcements" />
               <span>
@@ -127,32 +135,10 @@
               </span>
             </label>
           </fieldset>
-
           <div class="pray-field">
             <label for="first_name">First name <span class="pray-optional">(optional)</span></label>
             <input id="first_name" type="text" name="first_name" value="" autocomplete="given-name" maxlength="100" />
           </div>
-
-          <div class="pray-field">
-            <label for="email">Email address</label>
-            <input id="email" type="email" name="email" value="" autocomplete="email" maxlength="254" required />
-          </div>
-
-          <!-- Spam trap: people never see or fill this field. -->
-          <div class="pray-hp" aria-hidden="true">
-            <label for="website">Leave this empty</label>
-            <input id="website" type="text" name="website" value="" tabindex="-1" autocomplete="off" />
-          </div>
-
-          <div>
-            <label class="pray-check">
-              <input type="checkbox" name="privacy" value="yes" required aria-describedby="privacy-help" />
-              <span>I'll keep these guides private, as their conditions ask.</span>
-            </label>
-            <!-- The notice comes from tu-distro's assets/prayer.json (npm run pray:sync-page); edit it there. -->
-            <p class="pray-help" id="privacy-help"><!--prayer:privacy-->The guides name believers only as they wished to be named, and some of the data in them may not be republished. Please share them by email or on paper, never on a website or social media.<!--/prayer--></p>
-          </div>
-
           <div class="pray-actions">
             <button class="btn btn-primary" type="submit">Sign up</button>
           </div>
@@ -165,6 +151,13 @@
           We'll send you one email to confirm. Nothing else arrives until you click the link inside it. You
           can change your choices or leave at any time from the link at the bottom of every email.
         </p>
+      </section>
+
+      <section class="section-block" id="why">
+        <h2 class="section-heading">Why the Ganges?</h2>
+        <p class="section-intro">One river runs through six places: Uttarakhand, Uttar Pradesh, Bihar, Jharkhand, West Bengal and Bangladesh. About 700 million people live there, nearly one person in every twelve on earth.</p>
+        <p class="section-intro">The river is born in ice high in the Himalaya, but it is filled by rain: most of a year's rain falls in the four months of the monsoon. It is a place of wonder. In the year 499, at what is now Patna, Aryabhata gave pi as 3.1416. The Kumbh Mela on its banks is the largest peaceful gathering of pilgrims on earth. More than 6,000 river dolphins swim in it, and where it meets the sea it holds the largest mangrove forest in the world.</p>
+        <p class="section-intro">The Ganges Pulse walks the river with you, one place a day. Each day begins by thanking God for something He made or gave there. Then it helps you pray for the people who live there.</p>
       </section>
 
       <section class="section-block">
@@ -185,7 +178,6 @@
           These carry general updates only. The prayer guides come by email, to keep them private.
         </p>
       </section>
-
     </main>
   </div>
 
@@ -217,6 +209,13 @@
         if (box) box.checked = true;
       }
       pick();
+      // The daily guide starts ticked on a fresh page: not when the link named a card, and not
+      // when the Worker sent the page back with an error and the reader's own ticks. It is done
+      // here and not with "checked" in the form, so the Worker's ticking of the boxes is untouched.
+      if (!location.hash && !document.querySelector('.pray-error, input[name="audience"]:checked')) {
+        var daily = document.querySelector('input[name="audience"][value="ganges-pulse-daily"]');
+        if (daily) daily.checked = true;
+      }
       window.addEventListener("hashchange", pick);
     })();
   </script>
