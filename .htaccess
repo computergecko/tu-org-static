@@ -1,0 +1,14 @@
+# The repo's root is the site's root, so repo files would be served as pages.
+# The main host (LiteSpeed behind Cloudflare) reads this file; the mirrors do not.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Refuse anything whose name starts with a dot, at any depth (.cpanel.yml,
+# .gitignore, .vscode/, .git/). /.well-known/ stays open: the host's
+# HTTPS certificate renewal answers there.
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteRule (^|/)\. - [F]
+
+# The note that goes inside offline.zip; it is not a page.
+RewriteRule ^Whatisinthezipfile\.txt$ - [F]
+</IfModule>
