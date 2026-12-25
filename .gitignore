@@ -2,6 +2,8 @@
 # (cPanel deploys the checkout; the GitHub Pages / Netlify / Cloudflare / Vercel
 # mirrors serve the repo root). Anything committed here is publicly fetchable at
 # tsunamiunleashed.org/<filename>. Keep internal notes out.
+# On the main host, .htaccess refuses dot files and Whatisinthezipfile.txt;
+# the mirrors do not read .htaccess, so the rule above still holds.
 
 # Internal working notes and content drafts — not for publication
 TODO.md
@@ -12,3 +14,6 @@ wisdom-safety-privacy.md
 
 # Agent/tooling scratch
 .gstack/
+
+# Editor settings
+.vscode/
